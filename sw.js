@@ -1,10 +1,10 @@
 'use strict';
-const BUILD='play-5.0.0-eb9b92889e02',NAME='blade-banquet-'+BUILD;
+const BUILD='play-6.0.0-111f49d24cd7',NAME='blade-banquet-'+BUILD;
 const root=new URL('./',self.registration.scope).href;
 const files=['','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 const urls=files.map(path=>new URL(path,root).href);
 const requestURL=(u)=>new Request(u,{credentials:'same-origin',cache:'no-store',redirect:'error'});
-const isGame=txt=>txt.length>5777436&&txt.includes('<meta name="banquet-version" content="'+BUILD+'">')&&txt.includes('<!-- banquet-end:'+BUILD+' -->');
+const isGame=txt=>txt.length>9238703&&txt.includes('<meta name="banquet-version" content="'+BUILD+'">')&&txt.includes('<!-- banquet-end:'+BUILD+' -->');
 async function validate(resp,i){
  if(!resp||!resp.ok||resp.redirected||resp.type==='opaque')return false;
  if(i===0)return isGame(await resp.clone().text());
@@ -54,7 +54,7 @@ self.addEventListener('fetch',evt=>{
  // Fragments describe a local match, not a different app file.
  url.hash='';
  let key=url.href;
- if(key===root+'index.html'||key===root+'?launch=app'||key===root+'?v=2'||key===root+'?v=3'||key===root+'?v=4'||key===root+'?v=5')key=root;
+ if(key===root+'index.html'||key===root+'?launch=app'||key===root+'?v=2'||key===root+'?v=3'||key===root+'?v=4'||key===root+'?v=5'||key===root+'?v=6')key=root;
  if(!urls.includes(key))return;
  evt.respondWith((async()=>{
    const cache=await caches.open(NAME);

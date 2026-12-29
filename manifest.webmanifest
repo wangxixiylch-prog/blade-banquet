@@ -3,12 +3,12 @@
   "name": "刀下留鲜",
   "short_name": "刀下留鲜",
   "lang": "zh-CN",
-  "start_url": "./?v=5",
+  "start_url": "./?v=6",
   "scope": "./",
   "display": "standalone",
   "background_color": "#130d16",
   "theme_color": "#130d16",
-  "description": "迎着斩光转动蓝刃。挡住、蓄力、回击，带着最后一块冲过六关。",
+  "description": "听鼓转刃，踩准重音反击。三首乐曲，六关刀法，离线也能玩。",
   "icons": [
     {
       "src": "./icon-192.png",

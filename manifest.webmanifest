@@ -3,12 +3,12 @@
   "name": "刀下留鲜",
   "short_name": "刀下留鲜",
   "lang": "zh-CN",
-  "start_url": "./?v=3",
+  "start_url": "./?v=4",
   "scope": "./",
   "display": "standalone",
   "background_color": "#130d16",
   "theme_color": "#130d16",
-  "description": "五场机关擂台，断甲修复，绝技反击。飞鲜斩、一刀准、十二关和随心切。",
+  "description": "指尖左右滑，躲开大厨的双刀。只剩一小块，也能反击。另有机关擂台、飞鲜斩、一刀准、十二关和随心切。",
   "icons": [
     {
       "src": "./icon-192.png",
